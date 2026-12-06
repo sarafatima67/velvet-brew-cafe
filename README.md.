@@ -1,0 +1,48 @@
+# ☕ Velvet Brew Cafe
+
+Welcome to **Velvet Brew Cafe**, a café-themed website created as our First Semester End-Semester Project for the Information and Communication Technology (ICT) course.
+
+## 📌 About the Project
+Velvet Brew Cafe is a website designed to present a modern café experience. It consists of three main sections:
+
+- **Home Page:** Introduces the café and welcomes visitors.
+- **Products Page:** Displays the café's products.
+- **Contact Page:** Provides contact information for visitors.
+
+## 🛠️ Technologies Used
+- HTML
+- CSS
+  
+
+## 👥 Team Members
+
+| Name | Contribution |
+
+| Haider Hayat | Home Page |
+| Zoha Shafqat | Products Page |
+| Sara Faima | Contact Page |
+
+## ▶️ How to Run the Project
+
+1. Download or clone this repository.
+2. Extract the ZIP folder if downloaded.
+3. Open the project folder in Visual Studio Code.
+4. Locate the `index.html` file.
+5. Open it in your browser or use the Live Server extension in VS Code.
+6. Explore the different pages of Velvet Brew Cafe.
+
+## 🎓 Project Details
+
+- **Course:** Information and Communication Technology (ICT)
+- **Project:** End-Semester Project
+- **Semester:** First Semester
+- **Instructor:** Ma'am Maham Saleem
+
+## 🎯 Objective
+
+The purpose of this project was to apply our basic web development knowledge, explore website designing, and gain practical experience working collaboratively as a team.
+
+---
+**Thank you for visiting Velvet Brew Cafe! ☕**
+
+*Designed and developed with teamwork and creativity.*
