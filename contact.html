@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Velvet Brew Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- navigation bar -->
+  <header class="navbar">
+    <div class="container flex-between">
+      <a href="index.html" class="brand">☕ Velvet Brew Café</a>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="index.html#story">STORY</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="contact.html" class="active">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- page heading -->
+  <section class="contact-heading">
+    <div class="container">
+      <h1>GET IN TOUCH</h1>
+      <p>Questions, bookings or feedback? We would love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- details and form -->
+  <section class="contact-section">
+    <div class="container contact-grid">
+
+      <!-- left box: cafe details -->
+      <div class="contact-box">
+        <h2>Visit Our Café</h2>
+        <p><span class="label">Address:</span> Main Boulevard, Canal Road, Faisalabad</p>
+        <p><span class="label">Phone:</span> +92 300 1234567</p>
+        <p><span class="label">Email:</span> hello@velvetbrewcafe.pk</p>
+        <p><span class="label">Hours:</span> Mon – Sun: 8:00 AM to 11:00 PM</p>
+
+        <div class="discount">
+          <strong>Student Discount Available!</strong>
+          <p>Show your university ID card at the counter for 15% off all signature lattes.</p>
+        </div>
+      </div>
+
+      <!-- right box: contact form -->
+      <div class="contact-box">
+        <h2>Send Us a Message</h2>
+
+        <form action="#" method="post">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="reason">Reason</label>
+          <select id="reason" name="reason">
+            <option>General Question</option>
+            <option>Table Booking</option>
+            <option>Feedback</option>
+            <option>Party / Event</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- google map (optional) -->
+    <div class="container">
+      <div class="contact-box map-box">
+        <h2>Find Us Here</h2>
+        <iframe src="https://www.google.com/maps?q=Canal+Road+Faisalabad&output=embed" width="100%" height="280" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container flex-between">
+      <div class="socials">Follow Us <a href="#">FB</a> <a href="#">IG</a></div>
+      <p>© 2026 Velvet Brew Café | NUCES Faisalabad-Chiniot Campus</p>
+    </div>
+  </footer>
+
+</body>
+</html>
